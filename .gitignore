@@ -1,0 +1,14 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit API credentials
+.env
+*.env
+api_keys.json
+credentials.json
+service-account-key.json
+
+# Data files with PII
+data/raw/
+exports/*.csv
